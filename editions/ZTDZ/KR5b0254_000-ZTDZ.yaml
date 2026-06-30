@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5b0254/ZTDZ/v1/juan/0
+seq: 0
+front:
+  text: 四篇同卷此七
+  hash: sha256:60bfd823ab02a74be60b37418f0830d2e45893513cf75f7ef48ddc980d909e14
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5b0254_SJB_000-100491a, image: sjb/10/100491a.png}
+body:
+  text: 許眞君受錬形神上清畢道法要節文天樞院都司須知令天樞院都司須知格靈寳浄明天樞都司法院須知法文許眞君受錬形神上清畢道法要節文太上曰靈寳本章迴骸起死治病伏魔馘毒伐惡皆有大帥擲火之神常來護衞大神即人之心擲火之神即人之魂心與魂分錬爲上眞上眞巳成出入腦門爲泥丸内包至眞合成元始玉文全印神章自然大道是謂无量玄玄第一法養神錬形護魂歸一之章中理五炁混合百神和合自然調神之章九和十合變化上清千和萬合自然成眞氣合元靈神處生之章中有度人不死之神長生大君錬神德就出入自在神章泥丸絳宫第二法玉清佩符受命神章執符把籙齊到帝前玉清受神助氣神章赤書玉字八威龍文玉清形神得備神章青帝護魂白帝侍魄玉清合神自然神章元始符命時刻昇遷第三法捍邪操惡之炁魔無干犯鬼無妖精仙道難固鬼道易邪攝正自然群魔稟伏之炁三官北酆明檢鬼營金鉞前戮巨天後刑伐惡除邪之氣千千截首萬萬剪形魔無干犯鬼無妖精治病養生之氣無英公子白元尊神太一司命桃康合延還元治病之氣風疼風裏去氣痛隨氣滅許眞君受錬形神上清畢道法要節文
+  hash: sha256:92b2b5ff76aed0caff808574f4289440dcbc8b99c54fd6a638acf37d887ee48c
+metadata:
+  title: 許真君受鍊形神上清畢道法要節文
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+  date: '2015-08-29 00:15:20.024643'
+  source:
+    repository: kanripo
+    path: KR5b0254/KR5b0254_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:1dedcf808140ebe8a693ed28765ce0a4e68d0c9a2544f6ef5011e3f580eb251d

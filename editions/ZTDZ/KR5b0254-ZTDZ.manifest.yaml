@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0254/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0254/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 許真君受鍊形神上清畢道法要節文
+  date: '2015-08-29 00:15:20.024643'
+  source:
+    repository: kanripo
+    path: KR5b0254
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0254_000-ZTDZ.yaml, hash: 'sha256:1dedcf808140ebe8a693ed28765ce0a4e68d0c9a2544f6ef5011e3f580eb251d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0254_000-ZTDZ.markers.yaml, hash: 'sha256:b97bae75ca9a9bb28a53ece197b2678b9b13beaa91dd6a1463cd14126269d060'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0254_SJB_000-100491a
+    span:
+    - body
+    - 0
+    - 421
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:de75e5042ef4582e62ff24ce80d0c0629ae1edbad906d99c9475b7f24d82fff6
